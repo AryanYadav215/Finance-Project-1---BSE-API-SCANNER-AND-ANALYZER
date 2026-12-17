@@ -422,7 +422,7 @@ def main():
             input("Press Enter...")
             return
         analyzer.interactive_mode()
-    exce    pt Exception as e:
+    except Exception as e:
         print(f"\n❌ Error: {e}")
         import traceback
         traceback.print_exc()
